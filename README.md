@@ -1,6 +1,10 @@
 # VORTEX 
 DAO ecosystem 
-### 
+##
+
+# features
+
+
 
 VORTEX OS
 
