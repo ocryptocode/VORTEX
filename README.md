@@ -1,5 +1,3 @@
-
-
 # VORTEX 
 DAO ecosystem 
 ##
