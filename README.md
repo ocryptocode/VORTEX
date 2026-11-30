@@ -6,11 +6,9 @@ DAO ecosystem
 
 
 
-VORTEX OS
-
+VORTEX OS:
 
 Deals platform
-
 Whop stores
 
 ## vortex os tools
