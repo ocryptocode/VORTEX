@@ -1,6 +1,5 @@
 # VORTEX 
-DAO ecosystem 
-##
+DAO ecosystem
 
 # features
 
