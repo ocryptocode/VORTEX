@@ -9,8 +9,10 @@ VORTEX OS:
 
 Deals platform
 Whop stores
-
-## vortex os tools
 whop services
 
 ### website
+
+https://wolfist-academy-prohustlers-projects.vercel.app/
+
+https://vortex-wire-prohustlers-projects.vercel.app/
