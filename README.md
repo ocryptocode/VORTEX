@@ -3,10 +3,6 @@ DAO ecosystem
 
 
 
-# features
-
-
-
 VORTEX OS:
 
 Deals platform
