@@ -1,6 +1,4 @@
 # VORTEX 
-DAO ecosystem
-
 
 
 VORTEX OS:
