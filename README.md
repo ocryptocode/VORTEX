@@ -6,6 +6,7 @@ VORTEX OS:
 Deals platform
 Whop stores
 whop services
+financial deals
 
 ### website
 
